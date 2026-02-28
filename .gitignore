@@ -1,0 +1,15 @@
+# Archivos compilados
+*.class
+
+# Carpetas de compilación
+bin/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+.metadata/
